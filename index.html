@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Profesional Mochammad Rizki Anugrah - Junior IT, UI/UX Designer, dan Web & Android Developer. Halaman Utama.">
+  <meta name="keywords" content="Mochammad Rizki Anugrah, Portofolio IT, UI/UX Designer, Android Developer, Web Developer, Universitas Budi Luhur, TKJ">
+  <meta name="author" content="Mochammad Rizki Anugrah">
+  
+  <title>Rizki Anugrah | Home - Personal Portfolio Design</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            peach: {
+              DEFAULT: '#F5B041',
+              light: '#FAD7A0',
+              accent: '#E67E22',
+            },
+            charcoal: {
+              DEFAULT: '#0B0B0B',
+              light: '#141414',
+              card: 'rgba(20, 20, 20, 0.75)',
+              border: '#222222',
+            }
+          },
+          fontFamily: {
+            syne: ['Syne', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-charcoal text-white font-sans antialiased min-h-screen overflow-x-hidden">
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-ring"></div>
+    <div class="loader-text">LOADING PORTFOLIO</div>
+  </div>
+
+  <!-- Floating Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Background Ambient Glow -->
+  <div class="fixed top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-peach/5 blur-[120px] pointer-events-none z-0"></div>
+
+  <!-- Main Container: Dual Column Grid on Desktop -->
+  <div class="grid grid-cols-1 md:grid-cols-12 min-h-screen relative z-10">
+    
+    <!-- LEFT COLUMN (col-span-8): Portfolio Showcase (Mockups) -->
+    <main class="md:col-span-8 p-4 md:p-8 space-y-12 bg-neutral-900/40 border-r border-charcoal-border">
+      
+      <!-- HEADER LABEL IN LEFT COLUMN -->
+      <div class="flex justify-between items-center text-xs text-neutral-400 uppercase tracking-widest px-2">
+        <span>[ Interactive Portofolio Viewport ]</span>
+        <span class="hidden sm:inline">Tangerang Selatan, Banten</span>
+      </div>
+
+      <!-- MOCKUP 1: INTERACTIVE PORTFOLIO APP -->
+      <section id="mockup-interactive" class="bg-white rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 text-charcoal flex flex-col min-h-[600px] transition-all duration-300 hover:shadow-peach/5">
+        
+        <!-- Mockup Browser Topbar -->
+        <div class="bg-neutral-100 px-6 py-4 border-b border-neutral-200 flex items-center justify-between">
+          <div class="flex space-x-2">
+            <div class="w-3 h-3 rounded-full bg-red-400"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+          </div>
+          <!-- Mockup Navigation (Links to Real Pages) -->
+          <nav class="flex space-x-1 sm:space-x-2">
+            <a href="index.html" class="tab-btn active px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Home</a>
+            <a href="resume.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Resume</a>
+            <a href="projects.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Projects</a>
+            <a href="about.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">About Me</a>
+            <a href="contact.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Contact</a>
+          </nav>
+          <div class="hidden sm:flex items-center space-x-1.5">
+            <div class="w-4 h-4 rounded-full bg-peach flex items-center justify-center text-[10px] text-charcoal font-bold font-syne">R</div>
+            <span class="text-xs font-semibold font-syne tracking-wide">RIZKI</span>
+          </div>
+        </div>
+
+        <!-- MOCKUP CONTENT CONTAINER -->
+        <div class="p-6 md:p-10 flex-grow relative overflow-hidden bg-[#FAFAF8]">
+          
+          <!-- HOME CONTENT (FORMAL HERO) -->
+          <div class="space-y-8 animate-fade-in reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              
+              <!-- Left info in Hero -->
+              <div class="lg:col-span-7 space-y-6">
+                <div id="dynamic-greeting" class="greeting-badge inline-flex items-center space-x-2 px-3 py-1 bg-neutral-100 rounded-full border border-neutral-200 text-xs font-semibold text-neutral-600">
+                  <span class="w-2 h-2 rounded-full bg-green-500 animate-ping"></span>
+                  <span>Open to Projects</span>
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-syne font-extrabold text-charcoal leading-tight">
+                  I'm <span class="text-peach-accent underline decoration-peach decoration-wavy underline-offset-4">Rizki</span>,<br>
+                  Junior Developer.
+                </h1>
+                
+                <p class="text-neutral-600 font-sans text-sm sm:text-base leading-relaxed max-w-lg">
+                  Mahasiswa Teknik Informatika Universitas Budi Luhur dan lulusan TKJ dengan spesialisasi pengembangan web/android serta UI/UX Design menggunakan Figma.
+                </p>
+
+                <!-- Mini Metrics -->
+                <div class="grid grid-cols-2 gap-4 border-t border-neutral-200 pt-6">
+                  <div>
+                    <span class="text-3xl font-syne font-bold text-charcoal">3+</span>
+                    <p class="text-xs text-neutral-500 uppercase tracking-wider">Tahun Fokus IT</p>
+                  </div>
+                  <div>
+                    <div class="flex items-center space-x-0.5">
+                      <span class="text-3xl font-syne font-bold text-charcoal">5.0</span>
+                      <span class="text-peach font-bold text-lg">★</span>
+                    </div>
+                    <p class="text-xs text-neutral-500 uppercase tracking-wider">Komitmen Kualitas</p>
+                  </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="flex flex-wrap gap-4 pt-2">
+                  <a href="contact.html" class="bg-charcoal text-white hover:bg-neutral-800 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-center transition-all duration-300 transform hover:-translate-y-0.5 shadow-md">
+                    Hubungi Saya
+                  </a>
+                  <a href="resume.html" class="border border-neutral-300 text-charcoal hover:bg-neutral-100 px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider text-center transition-all duration-300">
+                    Lihat Resume ↗
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right image in Hero (Formal Portrait inside Arch) -->
+              <div class="lg:col-span-5 flex justify-center relative">
+                <div class="absolute -top-4 -left-4 w-12 h-12 border-t-2 border-l-2 border-peach rounded-tl-xl hidden lg:block"></div>
+                <div class="absolute -bottom-4 -right-4 w-12 h-12 border-b-2 border-r-2 border-peach rounded-br-xl hidden lg:block"></div>
+                
+                <!-- Modern Arch Frame -->
+                <div class="relative w-64 h-80 sm:w-72 sm:h-90 overflow-hidden rounded-t-full border-4 border-white shadow-xl bg-peach-light">
+                  <img src="assetimage/gambarFormal.jpg" alt="Mochammad Rizki Anugrah - Formal Profile" class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-500">
+                  <!-- Styled star banner -->
+                  <div class="absolute bottom-4 right-4 bg-charcoal text-white px-3 py-1 rounded-full text-[10px] uppercase font-bold tracking-widest font-syne">
+                    EST. 2005
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- MOCKUP 2: SECONDARY TECHNICAL & SERVICES PREVIEW (Shared template element) -->
+      <section id="mockup-secondary" class="bg-charcoal rounded-3xl overflow-hidden shadow-2xl border border-charcoal-border flex flex-col min-h-[600px] text-white transition-all duration-300 hover:shadow-peach/5 reveal">
+        
+        <!-- Browser Topbar -->
+        <div class="bg-charcoal-light px-6 py-4 border-b border-charcoal-border flex items-center justify-between">
+          <div class="flex space-x-2">
+            <div class="w-3 h-3 rounded-full bg-neutral-700"></div>
+            <div class="w-3 h-3 rounded-full bg-neutral-700"></div>
+            <div class="w-3 h-3 rounded-full bg-neutral-700"></div>
+          </div>
+          <span class="text-xs uppercase tracking-widest text-neutral-500 font-bold font-syne">Dashboard / Services & Stack</span>
+          <span class="text-xs text-peach font-bold font-syne">ONLINE</span>
+        </div>
+
+        <div class="p-6 md:p-10 flex-grow bg-charcoal space-y-8">
+          
+          <!-- Heading -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8 space-y-2">
+              <span class="text-xs uppercase font-extrabold tracking-widest text-peach font-syne">Technical Competencies</span>
+              <h2 class="text-3xl font-syne font-extrabold tracking-tight">Keahlian & Infrastruktur IT</h2>
+              <p class="text-xs text-neutral-400 max-w-lg leading-relaxed">
+                Pemeliharaan jaringan komputer, perakitan, dan troubleshooting perangkat keras yang didukung oleh keahlian pemrograman frontend tingkat tinggi.
+              </p>
+            </div>
+            
+            <!-- Secondary Portrait (Formal 1) -->
+            <div class="lg:col-span-4 flex justify-end">
+              <div class="w-24 h-24 rounded-2xl overflow-hidden border-2 border-peach shadow-lg">
+                <img src="assetimage/gambarformal1.jpg" alt="Rizki Formal Alt" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-300">
+              </div>
+            </div>
+          </div>
+
+          <!-- Services Grid (Glassmorphism + Colored lines underneath) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            
+            <!-- Service 1 -->
+            <div class="bg-charcoal-card p-5 rounded-2xl border border-charcoal-border flex flex-col justify-between relative overflow-hidden backdrop-blur-md group hover:border-neutral-700 transition duration-300 tilt-card">
+              <div class="space-y-2">
+                <span class="text-xl">🌐</span>
+                <h4 class="text-sm font-bold">Web Dev</h4>
+                <p class="text-[11px] text-neutral-400">Pengembangan backend & frontend interaktif.</p>
+              </div>
+              <div class="absolute bottom-0 left-0 right-0 h-1 bg-blue-500"></div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-charcoal-card p-5 rounded-2xl border border-charcoal-border flex flex-col justify-between relative overflow-hidden backdrop-blur-md group hover:border-neutral-700 transition duration-300 tilt-card">
+              <div class="space-y-2">
+                <span class="text-xl">🎨</span>
+                <h4 class="text-sm font-bold">UI/UX Figma</h4>
+                <p class="text-[11px] text-neutral-400">Desain antarmuka modern & wireframing.</p>
+              </div>
+              <div class="absolute bottom-0 left-0 right-0 h-1 bg-red-500"></div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-charcoal-card p-5 rounded-2xl border border-charcoal-border flex flex-col justify-between relative overflow-hidden backdrop-blur-md group hover:border-neutral-700 transition duration-300 tilt-card">
+              <div class="space-y-2">
+                <span class="text-xl">📱</span>
+                <h4 class="text-sm font-bold">Android Dev</h4>
+                <p class="text-[11px] text-neutral-400">Penyusunan file XML responsif aplikasi Android.</p>
+              </div>
+              <div class="absolute bottom-0 left-0 right-0 h-1 bg-yellow-500"></div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="bg-charcoal-card p-5 rounded-2xl border border-charcoal-border flex flex-col justify-between relative overflow-hidden backdrop-blur-md group hover:border-neutral-700 transition duration-300 tilt-card">
+              <div class="space-y-2">
+                <span class="text-xl">🔌</span>
+                <h4 class="text-sm font-bold">IT Support</h4>
+                <p class="text-[11px] text-neutral-400">Troubleshooting jaringan & pemeliharaan server.</p>
+              </div>
+              <div class="absolute bottom-0 left-0 right-0 h-1 bg-green-500"></div>
+            </div>
+
+          </div>
+
+          <!-- Bottom details -->
+          <div class="border-t border-charcoal-border pt-4 flex flex-col sm:flex-row justify-between items-center text-xs text-neutral-400 space-y-2 sm:space-y-0">
+            <span>Universitas Budi Luhur - S1 Teknik Informatika</span>
+            <div class="flex space-x-2">
+              <span class="px-2 py-0.5 bg-neutral-800 rounded">Router Config</span>
+              <span class="px-2 py-0.5 bg-neutral-800 rounded">Tailwind CSS</span>
+              <span class="px-2 py-0.5 bg-neutral-800 rounded">Figma Wireframes</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- RIGHT COLUMN (col-span-4): Presentation Metadata Panel -->
+    <aside class="md:col-span-4 h-auto md:h-screen md:sticky md:top-0 bg-charcoal text-white flex flex-col justify-between p-8 md:p-12 border-t md:border-t-0 md:border-l border-charcoal-border space-y-8 md:space-y-0 overflow-y-auto z-10">
+      
+      <!-- Top Section -->
+      <div class="space-y-6">
+        <!-- Colored Accents bar -->
+        <div class="flex space-x-1.5 h-1.5 w-24">
+          <div class="w-1/4 h-full bg-blue-500"></div>
+          <div class="w-1/4 h-full bg-red-500"></div>
+          <div class="w-1/4 h-full bg-yellow-500"></div>
+          <div class="w-1/4 h-full bg-green-500"></div>
+        </div>
+        
+        <span class="text-xs uppercase tracking-widest text-neutral-500 font-bold block">Developer Design Portfolio</span>
+        
+        <!-- Contextual Title -->
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-syne font-extrabold leading-tight text-white uppercase">
+          OVERVIEW<br>
+          & BRAND.
+        </h2>
+        
+        <!-- Contextual Description -->
+        <p class="text-neutral-400 text-xs sm:text-sm leading-relaxed max-w-sm">
+          Konsep portofolio interaktif modernist dengan dual mockup di sisi kiri, dioptimalkan secara teknis untuk memudahkan HR/perekrut meninjau kompetensi pemrograman dan desain antarmuka secara komprehensif.
+        </p>
+
+        <!-- Design philosophy badges -->
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Modernist Aesthetic</span>
+          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Manual Asset Integration</span>
+          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Non-Generic Slicing</span>
+          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Tailwind CSS</span>
+          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Vanilla JS</span>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE TERMINAL SECTION -->
+      <div class="space-y-3 pt-6 border-t border-charcoal-border">
+        <div class="flex items-center justify-between text-xs text-neutral-500">
+          <span class="font-mono text-[10px] uppercase font-bold tracking-wider">rizki-shell.sh (v2.0.0)</span>
+          <span class="w-2.5 h-2.5 rounded-full bg-green-500 animate-ping"></span>
+        </div>
+
+        <!-- Terminal Window Wrapper -->
+        <div class="relative bg-black rounded-2xl border border-neutral-800 font-mono text-xs overflow-hidden shadow-inner flex flex-col h-64 w-full">
+          <!-- Terminal Header -->
+          <div class="bg-neutral-900 px-4 py-2 border-b border-neutral-800 flex items-center justify-between">
+            <div class="flex space-x-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-green-500"></span>
+            </div>
+            <span class="text-neutral-500 text-[9px] uppercase tracking-wider font-bold">Bash Terminal</span>
+          </div>
+
+          <!-- Terminal Body -->
+          <div id="terminal-body" class="p-4 flex-grow overflow-y-auto space-y-2 text-green-400 relative">
+            <!-- Matrix rain canvas backdrop -->
+            <canvas id="matrix-canvas" class="absolute inset-0 w-full h-full opacity-0 pointer-events-none transition-opacity duration-350"></canvas>
+            
+            <!-- Terminal Text Content -->
+            <div class="relative z-10 space-y-2">
+              <div class="text-neutral-500 text-[10px]">[Ketik 'help' atau klik tombol shortcut di bawah]</div>
+              <div id="terminal-output" class="whitespace-pre-wrap leading-relaxed">Selamat datang di RizkiOS. Jalankan perintah untuk melihat detail CV.</div>
+              <div class="flex items-center space-x-1 mt-2">
+                <span class="text-peach font-bold font-syne">rizki-os&gt;</span>
+                <input type="text" id="terminal-input" class="bg-transparent border-none outline-none text-green-400 flex-grow font-mono focus:ring-0 p-0 text-xs" autocomplete="off" spellcheck="false">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terminal Shortcuts -->
+        <div class="flex flex-wrap gap-2 text-[10px] font-mono justify-start pt-1">
+          <button data-cmd="profile" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/profile</button>
+          <button data-cmd="skills" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/skills</button>
+          <button data-cmd="education" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/education</button>
+          <button data-cmd="neofetch" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/neofetch</button>
+          <button data-cmd="matrix" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/matrix</button>
+          <button data-cmd="clear" class="term-shortcut px-2.5 py-1 bg-neutral-800 border border-neutral-700 rounded text-neutral-300 hover:text-white hover:bg-neutral-700 transition">/clear</button>
+        </div>
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="space-y-6 pt-6 border-t border-charcoal-border md:border-t-0">
+        <div>
+          <p class="text-[10px] text-neutral-500 uppercase tracking-widest font-bold">Curated & Crafted By</p>
+          <span class="text-lg font-syne font-bold text-peach tracking-wide">Mochammad Rizki Anugrah</span>
+        </div>
+        
+        <div class="flex justify-between items-center text-xs text-neutral-500">
+          <span>Tangerang Selatan, ID</span>
+          <span>© 2026 Rizki</span>
+        </div>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
