@@ -275,7 +275,6 @@ document.addEventListener('DOMContentLoaded', () => {
   contact   - Info kontak resmi
   education - Riwayat pendidikan
   hobbies   - Minat & hobi
-  whoami    - Siapa kamu?
   neofetch  - System info ala Linux
   date      - Tanggal & waktu sekarang
   ls        - Daftar halaman portfolio
@@ -326,8 +325,6 @@ Android Dev (Java/XML) ██████████████░░░░░
  📚 Membaca Buku
 ─────────────────────
 "Code is poetry." ✨`,
-
-    whoami: `> root@rizki-os: Anda adalah seorang HR recruiter / pengunjung yang sedang meninjau portfolio Mochammad Rizki Anugrah. Selamat datang! 🤝`,
 
     neofetch: `        .--.          rizki@portfolio
        |o_o |         ─────────────────────
