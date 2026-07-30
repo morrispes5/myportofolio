@@ -30,6 +30,18 @@ Dokumen ini berisi pencatatan resmi mengenai perbaikan UI/UX, responsivitas navi
     - **Tautan Cepat**: Link langsung ke Unduh Resume CV, GitHub (`github.com/morrispes5`), Email, dan WhatsApp Fast-Reply.
   - **Interactive Terminal (`RizkiOS`)**: Tetap dipertahankan sebagai bukti kemampuan teknis interaktif dengan perintah bermanfaat (`/profile`, `/skills`, `/education`, `/contact`, `/neofetch`).
 
+### 4. Penambahan Visual Tech Stack & Tools Section pada Home Page (`index.html`)
+* **Pengembangan**: Menambahkan kisi-kisi (grid) responsif di bagian bawah Halaman Utama yang menampilkan 14 logo resmi teknologi dan tools:
+  - **Frontend**: HTML5, CSS3, JavaScript, Tailwind CSS
+  - **Backend & Database**: Node.js, PHP, MySQL, Prisma
+  - **Mobile**: Java, Kotlin, Android
+  - **Tools**: Git, GitHub, Figma
+* **Desain & Responsivitas**:
+  - Logo SVG resmi berwarna dengan nama teknologi di bawahnya.
+  - Grid responsif: 7 logo per baris pada Desktop (`lg`), dan 3–4 logo per baris pada Android/Mobile (`< sm`) agar tidak terpotong.
+  - Menggunakan efek hover terinterintegrasi (kartu terangkat naik dengan transisi border ke warna peach `#F5B041`).
+  - Bagian "Universitas Budi Luhur - S1 Teknik Informatika" tetap dipertahankan dengan rapi sebagai teks di bagian bawah.
+
 ---
 
 ## 📁 Struktur Berkas Proyek
