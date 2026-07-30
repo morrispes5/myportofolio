@@ -78,23 +78,49 @@
       <section id="mockup-interactive" class="bg-white rounded-3xl overflow-hidden shadow-2xl border border-neutral-200 text-charcoal flex flex-col min-h-[600px] transition-all duration-300 hover:shadow-peach/5">
         
         <!-- Mockup Browser Topbar -->
-        <div class="bg-neutral-100 px-6 py-4 border-b border-neutral-200 flex items-center justify-between">
-          <div class="flex space-x-2">
-            <div class="w-3 h-3 rounded-full bg-red-400"></div>
-            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
-            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+        <div class="bg-neutral-100 px-4 py-3 sm:px-6 sm:py-4 border-b border-neutral-200 relative">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+              <div class="flex space-x-1.5 sm:space-x-2">
+                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+              </div>
+              <div class="flex sm:hidden items-center space-x-1.5 pl-2 border-l border-neutral-300">
+                <div class="w-3.5 h-3.5 rounded-full bg-peach flex items-center justify-center text-[9px] text-charcoal font-bold font-syne">R</div>
+                <span class="text-xs font-bold font-syne tracking-wide text-neutral-800">RIZKI</span>
+              </div>
+            </div>
+
+            <!-- Desktop & Tablet Navigation (Horizontal Scrollable Tabs) -->
+            <nav class="hidden sm:flex space-x-1 sm:space-x-2 overflow-x-auto no-scrollbar py-0.5 max-w-full">
+              <a href="index.html" class="tab-btn active px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200 whitespace-nowrap">Home</a>
+              <a href="resume.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200 whitespace-nowrap">Resume</a>
+              <a href="projects.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200 whitespace-nowrap">Projects</a>
+              <a href="about.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200 whitespace-nowrap">About Me</a>
+              <a href="contact.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200 whitespace-nowrap">Contact</a>
+            </nav>
+
+            <div class="hidden sm:flex items-center space-x-1.5">
+              <div class="w-4 h-4 rounded-full bg-peach flex items-center justify-center text-[10px] text-charcoal font-bold font-syne">R</div>
+              <span class="text-xs font-semibold font-syne tracking-wide">RIZKI</span>
+            </div>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button id="mobile-menu-btn" aria-label="Toggle Navigation Menu" class="sm:hidden p-1.5 rounded-lg bg-neutral-200 text-charcoal hover:bg-neutral-300 transition-colors focus:outline-none flex items-center justify-center">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
           </div>
-          <!-- Mockup Navigation (Links to Real Pages) -->
-          <nav class="flex space-x-1 sm:space-x-2">
-            <a href="index.html" class="tab-btn active px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Home</a>
-            <a href="resume.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Resume</a>
-            <a href="projects.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Projects</a>
-            <a href="about.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">About Me</a>
-            <a href="contact.html" class="tab-btn px-3 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-200 hover:bg-neutral-200">Contact</a>
-          </nav>
-          <div class="hidden sm:flex items-center space-x-1.5">
-            <div class="w-4 h-4 rounded-full bg-peach flex items-center justify-center text-[10px] text-charcoal font-bold font-syne">R</div>
-            <span class="text-xs font-semibold font-syne tracking-wide">RIZKI</span>
+
+          <!-- Mobile Dropdown Menu -->
+          <div id="mobile-menu-dropdown" class="hidden sm:hidden pt-3 pb-1 border-t border-neutral-200 mt-2 space-y-1">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-neutral-200 text-charcoal">Home</a>
+            <a href="resume.html" class="block px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:bg-neutral-200 transition">Resume</a>
+            <a href="projects.html" class="block px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:bg-neutral-200 transition">Projects</a>
+            <a href="about.html" class="block px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:bg-neutral-200 transition">About Me</a>
+            <a href="contact.html" class="block px-3 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider text-neutral-700 hover:bg-neutral-200 transition">Contact</a>
           </div>
         </div>
 
@@ -275,26 +301,45 @@
           <div class="w-1/4 h-full bg-green-500"></div>
         </div>
         
-        <span class="text-xs uppercase tracking-widest text-neutral-500 font-bold block">Developer Design Portfolio</span>
+        <div class="inline-flex items-center space-x-2 px-3 py-1 bg-green-500/10 border border-green-500/30 rounded-full text-green-400 text-[10px] uppercase font-bold tracking-widest">
+          <span class="w-2 h-2 rounded-full bg-green-500 animate-ping"></span>
+          <span>Open to Work / Projects</span>
+        </div>
         
         <!-- Contextual Title -->
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-syne font-extrabold leading-tight text-white uppercase">
-          OVERVIEW<br>
-          & BRAND.
+          RECRUITER<br>
+          SUMMARY.
         </h2>
         
         <!-- Contextual Description -->
         <p class="text-neutral-400 text-xs sm:text-sm leading-relaxed max-w-sm">
-          Konsep portofolio interaktif modernist dengan dual mockup di sisi kiri, dioptimalkan secara teknis untuk memudahkan HR/perekrut meninjau kompetensi pemrograman dan desain antarmuka secara komprehensif.
+          Mahasiswa S1 Teknik Informatika (Univ. Budi Luhur) & Alumni TKJ. Siap berkontribusi dalam Web Dev, Application XML Slicing, UI/UX Figma, dan IT Support.
         </p>
 
-        <!-- Design philosophy badges -->
-        <div class="flex flex-wrap gap-2 pt-2">
-          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Modernist Aesthetic</span>
-          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Manual Asset Integration</span>
-          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Non-Generic Slicing</span>
-          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Tailwind CSS</span>
-          <span class="px-3 py-1 bg-charcoal-light border border-charcoal-border rounded-full text-[10px] uppercase font-bold tracking-wider text-neutral-300">Vanilla JS</span>
+        <!-- Recruiter Key Info Badges -->
+        <div class="space-y-2 pt-1 text-xs">
+          <div class="flex items-center justify-between p-2.5 bg-charcoal-light border border-charcoal-border rounded-xl">
+            <span class="text-neutral-400 text-[11px]">📍 Lokasi</span>
+            <span class="font-semibold text-white">Pamulang, Tangsel</span>
+          </div>
+          <div class="flex items-center justify-between p-2.5 bg-charcoal-light border border-charcoal-border rounded-xl">
+            <span class="text-neutral-400 text-[11px]">🎓 Kampus</span>
+            <span class="font-semibold text-white">Univ. Budi Luhur</span>
+          </div>
+          <div class="flex items-center justify-between p-2.5 bg-charcoal-light border border-charcoal-border rounded-xl">
+            <span class="text-neutral-400 text-[11px]">📄 Resume CV</span>
+            <a href="resume.html" class="font-bold text-peach hover:underline">Lihat Detail ↗</a>
+          </div>
+        </div>
+
+        <!-- Tech Stack Tags -->
+        <div class="flex flex-wrap gap-1.5 pt-2">
+          <span class="px-2.5 py-1 bg-charcoal-light border border-charcoal-border rounded-lg text-[10px] font-bold text-neutral-300">HTML/CSS/JS</span>
+          <span class="px-2.5 py-1 bg-charcoal-light border border-charcoal-border rounded-lg text-[10px] font-bold text-neutral-300">Tailwind CSS</span>
+          <span class="px-2.5 py-1 bg-charcoal-light border border-charcoal-border rounded-lg text-[10px] font-bold text-neutral-300">Figma UI/UX</span>
+          <span class="px-2.5 py-1 bg-charcoal-light border border-charcoal-border rounded-lg text-[10px] font-bold text-neutral-300">Android Java/XML</span>
+          <span class="px-2.5 py-1 bg-charcoal-light border border-charcoal-border rounded-lg text-[10px] font-bold text-neutral-300">IT Support</span>
         </div>
       </div>
 

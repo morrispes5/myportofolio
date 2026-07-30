@@ -309,8 +309,16 @@ aside::-webkit-scrollbar-thumb:hover {
 }
 
 /* ============================================
-   RESPONSIVE FIXES
+   RESPONSIVE & NAV UTILITIES
    ============================================ */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 @media (max-width: 768px) {
   #back-to-top {
     bottom: 16px;
@@ -320,3 +328,4 @@ aside::-webkit-scrollbar-thumb:hover {
     font-size: 14px;
   }
 }
+

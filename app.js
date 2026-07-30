@@ -22,6 +22,18 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ============================================
+  // 1.1. MOBILE MENU TOGGLE
+  // ============================================
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenuDropdown = document.getElementById('mobile-menu-dropdown');
+  if (mobileMenuBtn && mobileMenuDropdown) {
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenuDropdown.classList.toggle('hidden');
+    });
+  }
+
+
+  // ============================================
   // 2. DYNAMIC TIME-BASED GREETING
   // ============================================
   const greetingEl = document.getElementById('dynamic-greeting');
