@@ -42,6 +42,19 @@ Dokumen ini berisi pencatatan resmi mengenai perbaikan UI/UX, responsivitas navi
   - Menggunakan efek hover terinterintegrasi (kartu terangkat naik dengan transisi border ke warna peach `#F5B041`).
   - Bagian "Universitas Budi Luhur - S1 Teknik Informatika" tetap dipertahankan dengan rapi sebagai teks di bagian bawah.
 
+### 5. Pembaruan Terminal Output Command `/skills` (`app.js`)
+* **Pengembangan**: Mengubah output grafik persentase lama pada command `/skills` di terminal interaktif `RizkiOS` menjadi struktur ASCII/CLI berkategori:
+  - **FRONTEND**: HTML5, CSS3, JavaScript, Tailwind CSS
+  - **BACKEND**: Node.js, PHP
+  - **DATABASE & ORM**: MySQL (Database), Prisma (ORM)
+  - **MOBILE DEVELOPMENT**: Java, Kotlin, Android, Android XML Layout
+  - **TOOLS & DESIGN**: Git, GitHub, Figma, google stich
+  - **IT INFRASTRUCTURE**: IT Support, Computer Networking, Router Config, Troubleshooting
+* **Kepatuhan Ketentuan**:
+  - Menghilangkan persentase subyektif.
+  - Memperjelas Prisma sebagai ORM (bukan Database).
+  - Mengatur lebar baris ASCII maksimal 38 karakter sehingga tidak terjadi horizontal overflow pada layar Android kecil.
+
 ---
 
 ## 📁 Struktur Berkas Proyek

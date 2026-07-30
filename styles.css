@@ -327,5 +327,9 @@ aside::-webkit-scrollbar-thumb:hover {
     height: 38px;
     font-size: 14px;
   }
+  #terminal-body {
+    font-size: 10px;
+    line-height: 1.35;
+  }
 }
 

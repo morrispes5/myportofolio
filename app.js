@@ -304,13 +304,32 @@ document.addEventListener('DOMContentLoaded', () => {
 ║  Status   : Open to Projects ✔          ║
 ╚═══════════════════════════════════════════╝`,
 
-    skills: `GRAFIK KEAHLIAN IT:
-═══════════════════════════════════════════
-Web Dev (HTML/CSS/JS)  ████████████████░░░░ 85%
-UI/UX Design (Figma)   ████████████████░░░░ 80%
-IT Support & Network   ███████████████░░░░░ 75%
-Android Dev (Java/XML) ██████████████░░░░░░ 70%
-═══════════════════════════════════════════`,
+    skills: `╔══════════════════════════════════════╗
+║         TECH STACK & SKILLS          ║
+╠══════════════════════════════════════╣
+║ [FRONTEND]                           ║
+║  ├─ HTML5, CSS3, JavaScript          ║
+║  └─ Tailwind CSS                     ║
+║                                      ║
+║ [BACKEND]                            ║
+║  └─ Node.js, PHP                     ║
+║                                      ║
+║ [DATABASE & ORM]                     ║
+║  ├─ MySQL (Database)                 ║
+║  └─ Prisma (ORM)                     ║
+║                                      ║
+║ [MOBILE DEVELOPMENT]                 ║
+║  ├─ Java, Kotlin, Android            ║
+║  └─ Android XML Layout               ║
+║                                      ║
+║ [TOOLS & DESIGN]                     ║
+║  ├─ Git, GitHub, Figma               ║
+║  └─ google stich                     ║
+║                                      ║
+║ [IT INFRASTRUCTURE]                  ║
+║  ├─ IT Support, Computer Networking  ║
+║  └─ Router Config, Troubleshooting   ║
+╚══════════════════════════════════════╝`,
 
     contact: `╔═══════════════════════════════════════════╗
 ║  KONTAK RESMI                           ║
