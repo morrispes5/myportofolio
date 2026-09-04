@@ -46,6 +46,11 @@ Mahasiswa Teknik Informatika dan lulusan Teknik Komputer & Jaringan (TKJ) dengan
 
 ## PROYEK PORTOFOLIO
 
+### TaskFlow — Focus Game (Web Productivity App)
+* **Live:** [morrispes5.github.io/taskflow-focus-game](https://morrispes5.github.io/taskflow-focus-game/)
+* **Repository:** [github.com/morrispes5/taskflow-focus-game](https://github.com/morrispes5/taskflow-focus-game)
+* Aplikasi produktivitas *local-first* berbasis React dan Vite untuk membantu mahasiswa mengatur task, menjalankan Focus Run, serta melakukan review, kalender, dan analytics. Data disimpan secara lokal menggunakan IndexedDB.
+
 ### Aplikasi Mobile Nasi Goreng Morriz (Android Development)
 * Merancang aplikasi pemesanan berbasis Android, mengimplementasikan *layout* XML responsif (termasuk *Welcome Screen* interaktif dengan judul dan navigasi yang jelas) untuk memastikan *User Experience* (UX) yang optimal.
 
