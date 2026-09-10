@@ -9,7 +9,7 @@ Portfolio statis satu halaman yang membantu recruiter dan calon klien memahami k
 - `index.html` adalah halaman utama dengan anchor: Work, Services, Skills, About, Experience, dan Contact.
 - `resume.html` adalah CV formal dan dapat dicetak lewat browser.
 - `projects.html`, `about.html`, dan `contact.html` adalah compatibility redirect ke section yang relevan di `index.html`.
-- `cvPortofolio.md` menyimpan CV dalam Markdown dan memuat TaskFlow yang akurat.
+- `cvPortofolio.md` menyimpan CV dalam Markdown dan memuat project portfolio yang akurat.
 
 ## Prinsip desain
 
@@ -21,10 +21,15 @@ Portfolio statis satu halaman yang membantu recruiter dan calon klien memahami k
 
 ## Project live
 
-TaskFlow — Focus Game adalah satu-satunya project live yang ditampilkan saat ini.
+Portfolio saat ini menampilkan dua project live yang dapat dicoba langsung.
 
 - Live: <https://morrispes5.github.io/taskflow-focus-game/>
 - Repository: <https://github.com/morrispes5/taskflow-focus-game>
+
+MorrizStore — Digital Marketplace
+
+- Live: <https://morrizstore.morriztech.cloud/>
+- Fokus: katalog produk digital, checkout, akun, dan pemantauan pesanan.
 
 Project lain hanya ditambahkan ketika sudah siap dipublikasikan; tidak ada placeholder yang mengklaim status live.
 
