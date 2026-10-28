@@ -34,7 +34,15 @@ Filter dan panel “Di balik proyek” membantu pengunjung menjelajahi koleksi. 
 
 ## Hosting
 
-Semua asset memakai path relatif, sehingga cocok untuk GitHub Pages dan custom domain. Perubahan domain/DNS dan deployment tidak termasuk dalam redesign ini.
+Semua asset memakai path relatif, sehingga cocok untuk GitHub Pages dan custom domain.
+
+### Versi aset wajib diperbarui saat rilis
+
+Setelah mengedit `styles.css` atau `app.js`, jalankan `node scripts/version-assets.mjs` lalu commit HTML dan direktori `assets/` yang dihasilkan. Nama file memuat hash konten agar browser tidak memasangkan HTML baru dengan CSS atau JavaScript lama. Simpan aset versi sebelumnya untuk tab yang masih memuat HTML lama. Upload aset terlebih dahulu, lalu ganti HTML terakhir.
+
+Pada 28 Oktober 2026, Chrome pada domain produksi memperlihatkan HTML enam proyek dengan stylesheet lama tanpa aturan `.showcase-grid`; akibatnya layout menjadi blok polos dan filter tersembunyi. Perbaikan menggunakan nama aset berversi, serta mengecilkan heading dan mengoreksi minimum lebar grid untuk layar sempit.
+
+Perbaikan diterapkan pada filesystem container portfolio yang sedang berjalan, dengan backup `/var/backups/portfolio-before-cachefix-20261028.tar`. Ini bukan rebuild image Coolify. Recreate dari image lama dapat mengembalikan versi lama; deployment terkelola berikutnya harus membangun repository `main` terbaru.
 
 ## Pemeriksaan lokal
 
