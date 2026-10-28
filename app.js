@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
+  document.documentElement.classList.add("js-ready");
   const header = document.querySelector("[data-header]");
   const menuToggle = document.querySelector("[data-menu-toggle]");
   const nav = document.querySelector("[data-nav]");
@@ -29,6 +30,25 @@ document.addEventListener("DOMContentLoaded", () => {
   updateScrollUI();
 
   backToTop?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" }));
+
+  const projectFilters = document.querySelector("[data-project-filters]");
+  const projectCards = [...document.querySelectorAll("[data-project]")];
+  const projectCount = document.querySelector("[data-project-count]");
+  if (projectFilters && projectCards.length) {
+    const filterButtons = [...projectFilters.querySelectorAll("[data-project-filter]")];
+    projectFilters.hidden = false;
+    filterButtons.forEach((button) => button.addEventListener("click", () => {
+      const filter = button.dataset.projectFilter;
+      let shown = 0;
+      projectCards.forEach((card) => {
+        const visible = filter === "all" || card.dataset.projectCategory === filter;
+        card.hidden = !visible;
+        if (visible) shown += 1;
+      });
+      filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+      if (projectCount) projectCount.textContent = `${shown} proyek ditampilkan`;
+    }));
+  }
 
   const revealItems = document.querySelectorAll(".reveal");
   if (reducedMotion || !("IntersectionObserver" in window)) {

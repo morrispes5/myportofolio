@@ -19,19 +19,18 @@ Portfolio statis satu halaman yang membantu recruiter dan calon klien memahami k
 - Animasi dipakai secukupnya: scroll reveal, rail teknologi yang bergerak pelan dan berhenti saat di-hover, active navigation, mobile menu, dan back-to-top.
 - Tidak ada loading screen, particle, terminal Matrix, efek tilt 3D, atau form kontak simulasi.
 
-## Project live
+## Showcase proyek
 
-Portfolio saat ini menampilkan dua project live yang dapat dicoba langsung.
+Bagian Work menampilkan proyek yang dapat dibuka publik, dengan label yang membedakan aplikasi/website publik dari preview dan panduan:
 
-- Live: <https://morrispes5.github.io/taskflow-focus-game/>
-- Repository: <https://github.com/morrispes5/taskflow-focus-game>
+- **MorrizStore** — toko produk digital: <https://morrizstore.morriztech.cloud/>.
+- **Muara Aspirasi** — portal aspirasi kampus: <https://muaraaspirasi.netlify.app/>.
+- **TaskFlow** — aplikasi produktivitas local-first: <https://morrispes5.github.io/taskflow-focus-game/>.
+- **RT 05 Takeda** — preview website publik; layanan lain masih dikembangkan: <https://rt05takeda.vercel.app/>.
+- **Air Bersih KSM** — panduan publik; aplikasi pengurus memakai akses terpisah: <https://morrispes5.github.io/Airbersih-KSM/>.
+- **Padelized Court Bintaro** — preview website booking: <https://padelized-court-bintaro.vercel.app/>.
 
-MorrizStore — Digital Marketplace
-
-- Live: <https://morrizstore.morriztech.cloud/>
-- Fokus: katalog produk digital, checkout, akun, dan pemantauan pesanan.
-
-Project lain hanya ditambahkan ketika sudah siap dipublikasikan; tidak ada placeholder yang mengklaim status live.
+Filter dan panel “Di balik proyek” membantu pengunjung menjelajahi koleksi. Gambar MorrizStore, Muara, dan RT05 berasal dari halaman publik proyek terkait; kartu TaskFlow memakai visual konsep yang sudah ada. Filter muncul saat JavaScript tersedia, sementara semua kartu tetap dapat dibaca tanpa JavaScript. Animasi menghormati pengaturan reduced motion.
 
 ## Hosting
 
