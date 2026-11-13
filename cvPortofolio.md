@@ -60,7 +60,7 @@ Mahasiswa Teknik Informatika dan lulusan Teknik Komputer & Jaringan (TKJ) dengan
 * Aplikasi produktivitas *local-first* berbasis React dan Vite untuk membantu mahasiswa mengatur task, menjalankan Focus Run, serta melakukan review, kalender, dan analytics. Data disimpan secara lokal menggunakan IndexedDB.
 
 ### RT 05 Takeda (Website dan Aplikasi Warga)
-* **Preview publik:** [rt05takeda.vercel.app](https://rt05takeda.vercel.app/)
+* **Preview publik:** [rt05takeda.com](https://rt05takeda.com/)
 * Website informasi lingkungan; aplikasi dan layanan pendukung masih dikembangkan.
 
 ### Aplikasi Mobile Nasi Goreng Morriz (Android Development)
